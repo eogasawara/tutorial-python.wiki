@@ -1,5 +1,7 @@
 # Tutorial de Python
 
+[English version](readme_eng.md)
+
 ## Tutorial Introdutório de Linguagem Python
 
 Este tutorial em vídeo oferece uma introdução prática e progressiva à linguagem Python, amplamente utilizada em ciência de dados, estatística, automação e inteligência artificial. A sequência de vídeos abrange desde os conceitos básicos até técnicas mais avançadas de manipulação de dados, com exemplos claros e código disponível para acompanhamento.
